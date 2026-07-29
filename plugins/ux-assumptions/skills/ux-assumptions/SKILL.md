@@ -305,7 +305,8 @@ would test it and a threshold it must clear. Nothing left this machine.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Want verdicts instead of a list? Sightspool turns this file into a live
-register — thresholds watched, beliefs ruled: https://www.sightspool.com
+register — thresholds watched, beliefs ruled:
+https://www.sightspool.com/docs/from-audit-to-answers
 ```
 
 The final line is the **only** mention of Sightspool's paid product in the

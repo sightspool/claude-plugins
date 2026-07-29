@@ -30,10 +30,15 @@ clear.
   measures nothing, so it rules nothing.
 - Re-run safe: existing entries, ids, and verdicts are never rewritten.
 
-The register format is [frozen and versioned](https://www.sightspool.com), so
-the file you get is portable — other tools (including Sightspool's paid
-register, which watches thresholds and rules verdicts) can read it, but the
-file is 100 % useful on its own.
+The register format is [frozen and versioned](https://www.sightspool.com/docs/the-register), so
+the file you get is portable — other tools can read it, and the file is 100 %
+useful on its own.
+
+**Ran the audit and wondering what to do next?**
+[From audit to answers](https://www.sightspool.com/docs/from-audit-to-answers)
+explains what the file is worth on its own, what it cannot do (it cannot watch
+your product), and what changes if you bring it somewhere that can settle the
+questions in it.
 
 ## License
 
