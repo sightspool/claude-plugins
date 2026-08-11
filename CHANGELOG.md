@@ -1,6 +1,6 @@
 # Changelog
 
-## CLI 0.1.0 / Claude plugin 0.2.0 — unreleased
+## CLI 0.1.0 / Claude plugin 0.2.0 — 11 Aug 2026
 
 - Add `sightspool audit [path]` with Claude Code, Codex CLI, and prompt-export
   adapters.
@@ -13,5 +13,5 @@
 - Add a stable JSON result envelope, explicit provider/privacy disclosure, CI,
   fixture coverage, and an `npm pack` installation smoke test.
 
-The npm package has not been published. Publication and a smoke test against the
-registry require explicit release approval.
+Release approved on 11 Aug 2026. The registry-backed smoke test remains the
+completion gate after publication.
