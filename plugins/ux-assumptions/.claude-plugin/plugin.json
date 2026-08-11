@@ -1,16 +1,16 @@
 {
   "name": "ux-assumptions",
-  "description": "Free UX assumption audit: reads your repo, finds the untested beliefs about users your product encodes (onboarding, gates, empty states, errors, pricing), and drafts them as a falsifiable register in ux-assumptions.md — belief, question, signal, threshold. Zero account, zero network; nothing leaves your machine.",
-  "version": "0.1.0",
+  "description": "Free product-assumption audit: Claude reads your repo locally and drafts a falsifiable ux-assumptions.md register. No Sightspool account, transport, or telemetry; Claude may process context under Anthropic's terms.",
+  "version": "0.2.0",
   "author": {
     "name": "Sightspool",
     "url": "https://www.sightspool.com"
   },
-  "homepage": "https://www.sightspool.com",
+  "homepage": "https://www.sightspool.com/for-coding-agents",
   "repository": "https://github.com/sightspool/claude-plugins",
   "license": "MIT",
   "keywords": [
-    "ux",
+    "product-intelligence",
     "assumptions",
     "audit",
     "product",

@@ -1,0 +1,45 @@
+{
+  "name": "sightspool",
+  "version": "0.1.0",
+  "description": "Host-neutral coding-agent audit for consequential product assumptions encoded in a repository.",
+  "type": "module",
+  "bin": {
+    "sightspool": "src/cli.mjs"
+  },
+  "files": [
+    "src",
+    "plugins/ux-assumptions/protocol/audit.md",
+    "README.md",
+    "CHANGELOG.md",
+    "RELEASING.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "smoke:pack": "node scripts/smoke-pack.mjs",
+    "verify": "npm test && npm run smoke:pack"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sightspool/claude-plugins.git"
+  },
+  "homepage": "https://www.sightspool.com/for-coding-agents",
+  "bugs": {
+    "url": "https://github.com/sightspool/claude-plugins/issues"
+  },
+  "keywords": [
+    "product-assumptions",
+    "coding-agent",
+    "claude-code",
+    "codex",
+    "product-intelligence"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

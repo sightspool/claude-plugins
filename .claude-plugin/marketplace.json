@@ -5,14 +5,14 @@
     "url": "https://www.sightspool.com"
   },
   "metadata": {
-    "description": "Sightspool plugins — falsifiable UX assumption tooling for founders who build with coding agents.",
-    "version": "0.1.0"
+    "description": "Sightspool plugins — falsifiable product-assumption tooling for people who build with coding agents.",
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "ux-assumptions",
       "source": "./plugins/ux-assumptions",
-      "description": "Free UX assumption audit: drafts the untested beliefs your product encodes as a falsifiable register (ux-assumptions.md). Zero account, zero network."
+      "description": "Free product-assumption audit: drafts a falsifiable ux-assumptions.md register. No Sightspool account, transport, or telemetry; Claude may process context under Anthropic's terms."
     }
   ]
 }
